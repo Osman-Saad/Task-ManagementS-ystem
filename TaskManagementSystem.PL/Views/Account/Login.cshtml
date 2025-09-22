@@ -1,0 +1,45 @@
+﻿@{
+	Layout = "_AuthLayout";
+}
+@model LoginViewModel
+<div class="page-content">
+	<div class="form-v4-content">
+		<div class="form-left">
+			<h2>INFOMATION</h2>
+			<p class="text-1">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Et molestie ac feugiat sed. Diam volutpat commodo.</p>
+			<p class="text-2"><span>Eu ultrices:</span> Vitae auctor eu augue ut. Malesuada nunc vel risus commodo viverra. Praesent elementum facilisis leo vel.</p>
+			<div class="form-left-last">
+				<a class="btn btn-light" asp-action="Register"> Have Not An Account </a>
+			</div>
+		</div>
+		<form class="form-detail" action="Login" method="post">
+			<h2>LOGIN FORM</h2>
+			<div asp-validation-summary="All" class="text-danger"></div>
+			<div class="form-group">
+					<label asp-for="Email" class="col-form-label">Your Email</label>
+					<input type="text" asp-for="Email" class="form-control input-text" required>
+					<span asp-validation-for="Email" class="text-danger"></span>
+			</div>
+				
+			<div class="form-group ">
+				<label asp-for="Password" class="col-form-label">Password</label>
+				<input type="password" asp-for="Password" class="form-control input-text" required>
+				<span asp-validation-for="Password" class="text-danger"></span>
+			</div>
+			<div class="form-checkbox">
+				<label class="container">
+					<p>Remmber Me</p>
+					<input type="checkbox" asp-for="RememberMe">
+					<span class="checkmark"></span>
+				</label>
+			</div>
+			<a asp-action="ForgetPassword">Forget Password</a>
+			<div class="form-row-last">
+				<input type="submit" class="register" value="Login">
+			</div>
+		</form>
+	</div>
+</div>
+@section Scripts {
+	<partial name="_ValidationScriptsPartial" />
+}

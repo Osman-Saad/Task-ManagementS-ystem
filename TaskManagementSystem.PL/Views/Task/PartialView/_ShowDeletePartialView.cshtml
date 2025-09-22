@@ -1,0 +1,29 @@
+﻿@model TaskViewModel
+
+<img src="~/@Model.CoverUrl" class="img-fluid" alt="Cover">
+<div class="form-group">
+    <label class="col-form-label"> Title</label>
+    <input class="form-control" type="text" asp-for="Title" />
+    <span asp-validation-for="Title" class="text-danger" />
+</div>
+<div class="form-group">
+    <label class="col-form-label"> Decription</label>
+    <input class="form-control" type="text" asp-for="Description" />
+    <span asp-validation-for="Description" class="text-danger" />
+</div>
+<div class="form-group">
+    <label class="col-form-label"> Created Date</label>
+    <input class="form-control" type="date" asp-for="CreatedDate" />
+    <span asp-validation-for="CreatedDate" class="text-danger" />
+</div>
+<div class="form-group">
+    <label class="col-form-label"> Deadline </label>
+    <input class="form-control" type="date" asp-for="Deadline" />
+    <span asp-validation-for="Deadline" class="text-danger" />
+</div>
+<div class="form-group">
+    <label class="col-form-label"> Status </label>
+    <input class="form-control" type="text" asp-for="Status" />
+    <span asp-validation-for="Status" class="text-danger" />
+</div>
+

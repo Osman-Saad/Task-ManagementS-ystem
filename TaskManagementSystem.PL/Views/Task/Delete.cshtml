@@ -1,0 +1,14 @@
+﻿@model TaskViewModel
+@{
+    ViewData["Title"] = "Delete Task";
+}
+<h4>Delete @Model.Title Task</h4>
+<br />
+<br />
+<div>
+ <form method="post">
+     <div asp-validation-summary="All"></div>
+        <partial name="PartialView/_ShowDeletePartialView" model="@Model" />
+        <input type="submit" class="btn btn-danger mt-4" value="Delete" asp-asp-route-id="@Model.Id" />
+ </form>
+</div>
