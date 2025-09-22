@@ -1,4 +1,4 @@
-namespace TaskManagementSystem.PL.Models
+namespace TaskManagementSystem.PL.ViewModels
 {
     public class ErrorViewModel
     {

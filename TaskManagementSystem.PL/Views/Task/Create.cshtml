@@ -1,0 +1,14 @@
+﻿@model TaskViewModel
+@{
+    ViewData["Title"] = "Create Task";
+}
+
+<form asp-action="Create" method="post" enctype="multipart/form-data">
+    <div asp-validation-summary="All"></div>
+    <partial name="PartialView/_CreateUpdatePartialView" />
+    <input type="submit" class="btn btn-info" value="Save" />
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

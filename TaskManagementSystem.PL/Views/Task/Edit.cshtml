@@ -1,0 +1,21 @@
+﻿@model TaskViewModel
+@{
+    ViewData["Title"] = "Edit Task";
+    var status = new SelectList(ViewBag.Status);
+}
+<form asp-action="Edit" method="post" enctype="multipart/form-data">
+    <div asp-validation-summary="All"></div>
+    <partial name="PartialView/_CreateUpdatePartialView" />
+    <div class="form-group">
+        <label class="col-form-label"> Status</label>
+        <select class="form-select" asp-for="Status" asp-items="status">
+            <option value="@null">---- Task Status ----</option>
+        </select>
+        <span asp-validation-for="Status" class="text-danger" />
+    </div>
+    <input type="submit" class="btn btn-info mt-2" value="Edit" />
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
